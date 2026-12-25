@@ -1,8 +1,10 @@
-<p align="center">
-  <img src="assets/greenski-icon.png" alt="Greenski logo" width="128" height="128">
-</p>
-
-# Greenski
+<h1>
+  <a name="greenski"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/greenski-compact.jpg">
+    <img src="docs/brand/greenski.jpg" width="100%" alt="Greenski — WhatsApp from the terminal.">
+  </picture>
+</h1>
 
 Greenski is a small WhatsApp linked-device daemon modeled after
 [Blueski](https://github.com/looskis/blueski). It exposes the same loopback HTTP
@@ -19,6 +21,8 @@ after the initial link.
 > affiliated with or supported by WhatsApp or Meta. Protocol changes can break
 > it, and automated or bulk messaging may violate WhatsApp's terms or trigger
 > account restrictions. Use a dedicated account while evaluating it.
+
+[**Requirements**](#requirements) · [Install and pair](#install-and-pair) · [Usage](#use) · [Reliability](#reliability-model)
 
 ## Requirements
 
